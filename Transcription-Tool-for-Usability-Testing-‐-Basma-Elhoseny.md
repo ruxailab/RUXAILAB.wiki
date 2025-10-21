@@ -1,3 +1,16 @@
+---
+title: Google Summer of Code 2025 – Transcription API
+contributor: Basma Elhoseny
+github: https://github.com/basmaelhoseny01
+project_repo: https://github.com/ruxailab/transcription-api
+organization: RUXAILAB
+program_link: https://summerofcode.withgoogle.com/programs/2025/projects/aOHlFhUA
+mentors:
+  - Marc
+  - Karine Pistili
+date: 2025-09-04
+---
+
 # <img align="center" width="60px" src="https://en.opensuse.org/images/9/91/Gsocsun.png"> GSoC'25 — Transcription Tool for Usability Testing
 
 This repository and its companion front-end integration are part of the **Google Summer of Code (GSoC) 2025** program with **RUXAI Lab**.  
