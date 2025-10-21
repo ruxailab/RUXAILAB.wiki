@@ -5,6 +5,6 @@
 - [Overview](GSoC)
   - **GSoC 2024**
   - **GSoC 2025**
-    - [Transcription Tool for Usability Testing - Basma Elhoseny](Transcription-Tool-for-Usability-Testing---Basma-Elhoseny)
-    - [UI Layout Optimization for RUXAILAB and Migrating the Codebase to Vue 3 - Sahitya Chandra](UI-Layout-Optimization-for-RUXAILAB-and-Migrating-the-Codebase-to-Vue-3---Sahitya-Chandra)
-    - [Disgitbot: GitHub-Discord Integration Platform - Tianqin Meng](Disgitbot-GitHub-Discord-Integration-Platform---Tianqin-Meng)
+    - [Transcription Tool for Usability Testing - Basma Elhoseny](https://github.com/ruxailab/RUXAILAB/wiki/Transcription-Tool-for-Usability-Testing-%E2%80%90-Basma-Elhoseny)
+    - [UI Layout Optimization for RUXAILAB and Migrating the Codebase to Vue 3 - Sahitya Chandra](https://github.com/ruxailab/RUXAILAB/wiki/UI-Layout-Optimization-for-RUXAILAB-and-Migrating-the-Codebase-to-Vue-3-%E2%80%90-Sahitya-Chandra)
+    - [Disgitbot: GitHub-Discord Integration Platform - Tianqin Meng](https://github.com/ruxailab/RUXAILAB/wiki/Disgitbot:-GitHub%E2%80%90Discord-Integration-Platform-%E2%80%90-Tianqin-Meng)
