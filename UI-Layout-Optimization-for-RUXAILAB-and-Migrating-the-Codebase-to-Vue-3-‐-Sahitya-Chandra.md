@@ -78,7 +78,7 @@ The UI layout optimization was a cornerstone of the project, aimed at enhancing 
 **Key Tasks and Achievements**:
 - **Authentication Pages**: Revamped Sign In, Sign Up, and Forgot Password views with modern, accessible designs.
 - **Study Creation Flow**: Overhauled the multi-step study creation process, introducing a new Accessibility test category and a simplified flow using a stepper.
-- **Dashboard and Admin Views**: Redesigned the Admin view with a complete new Dashboard view to a clean, modern layout with improved data grouping.
+- **Dashboard and Admin Views**: Redesigned the Admin view with a completely new Dashboard view to a clean, modern layout with improved data grouping.
 - **Report View Enhancements**: Upgraded the Report View for usability tests, adding user identification (full name and email or "Unknown" for anonymous users), test status (Completed or Pending), and admin actions like direct user deletion from the report table.
 - **Analytics Views**:
   - **General Analytics**: Improved layout with intuitive visualizations of user participation and test outcomes, including user-level test summaries.
@@ -175,10 +175,7 @@ Beyond coding, I actively engaged with the RUXAILAB community:
 
 
 ## Future Work
-- **Add Tests**: I am planning to implement unit and integrated tests for core functionality.
-- **Enhance Unmoderated Testing**: Add advanced features like real-time participant feedback and analytics.  
-- **Improve Heuristic Evaluation**: Expand heuristic evaluation templates and integrate automated scoring.  
-- **Optimize Performance**: Further optimize Vue 3 components for faster rendering and lower resource usage.  
+- **Add Tests**: I am planning to implement unit and integration tests for core functionality. 
 - **Community Contributions**: Continue mentoring new contributors and reviewing PRs to support RUXAILAB’s growth.  
 
 ## Conclusion
