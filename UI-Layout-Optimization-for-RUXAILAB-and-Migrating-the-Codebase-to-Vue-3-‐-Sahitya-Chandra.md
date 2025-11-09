@@ -170,10 +170,6 @@ Beyond coding, I actively engaged with the RUXAILAB community:
 | 22 | Chore: Removed debug logs | [#1000](https://github.com/ruxailab/RUXAILAB/pull/1000) | Merged | 2025-10-08 | 2025-10-13 |
 | 23 | Feat: Firebase storage usage calculation | [#1001](https://github.com/ruxailab/RUXAILAB/pull/1001) | Merged | 2025-10-14 | 2025-10-14 |
 
-## Additional Materials
-- Figma Designs(created pre GSoC): [Link](https://www.figma.com/design/RTqzPVGMfWuJZMwzqzc6Yc/UI-Layout-for-RUXAILAB?node-id=0-1&t=69M0BjmHgF7LjyTd-1)
-
-
 ## Future Work
 - **Add Tests**: I am planning to implement unit and integration tests for core functionality. 
 - **Community Contributions**: Continue mentoring new contributors and reviewing PRs to support RUXAILAB’s growth.  
