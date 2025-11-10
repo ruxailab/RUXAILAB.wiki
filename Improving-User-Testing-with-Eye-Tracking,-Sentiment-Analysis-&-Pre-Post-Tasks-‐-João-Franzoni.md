@@ -2,27 +2,16 @@
 
 ## Contributor Info
 
-<div container>
-<table>
-<tr>
-<td width="600px">
-• **Name:** João Franzoni <br />
-• **Organization:** <a href="https://github.com/ruxailab" target="_blank">RUXAILAB</a><br />
-• **Email:** <a href="mailto:joaofranzoni@example.com" target="_blank">joaofranzoni@example.com</a><br />
-• **GitHub:** <a href="https://github.com/joaofranzoni" target="_blank">joaofranzoni</a><br />
-• **Country:** Brazil
-</td>
-<td>
-<a href="https://github.com/joaofranzoni"><img src="https://github.com/joaofranzoni.png" height="250px" width="250px;" alt="João Franzoni"/></a>
-</td>
-</tr>
-</table>
-</div>
+- **Name:** João Franzoni  
+- **Organization:** [RUXAILAB](https://github.com/ruxailab)  
+- **Email:** [joaofranzoni0@gmail.com](mailto:joaofranzoni0@gmail.com)  
+- **GitHub:** [joaofranzoni](https://github.com/joaofranzoni)  
+- **Country:** Brazil
 
 ## Mentors' Info
 
 - **Mentor:** [Marc Gonzalez Capdevila](https://github.com/marcgc21)  
-- **Mentor:** Julio Manoel
+- **Mentor:** [Julio Manoel](https://github.com/JulioManoel)
 
 ## Project Details
 
