@@ -57,7 +57,7 @@ Developed a full eye-tracking system with:
 
 ### 2. Sentiment Analysis Integration
 - Facial sentiment detection using ML models deployed via API  
-- Integrated with RUXAILAB to capture user emotions in real-time during tasks  
+- Integrated with RUXAILAB to capture user emotions during tasks  
 - Optimized pipelines to reduce latency and improve accuracy  
 - **Key PRs:**
   - [Facial Sentiment Analysis Integration and Visualization #1007](https://github.com/ruxailab/RUXAILAB/pull/1007)  
@@ -67,9 +67,8 @@ Developed a full eye-tracking system with:
 ---
 
 ### 3. Pre/Post-Test Task Forms
-- Implemented customizable forms for SUS, NASA-TLX, and cognitive load assessment  
-- Enabled integration with session analytics and results export  
-- Supported real-time collection and visualization of user responses  
+- Implemented customizable forms for SUS, NASA-TLX  
+- Enabled integration with session analytics
 
 ---
 
@@ -98,26 +97,36 @@ Developed a full eye-tracking system with:
 | [GSOC-25] Update and Simplification of Gaze Tracking Prediction Pipeline | Eye Tracker API | [#41](https://github.com/ruxailab/eye-tracker-api/pull/41) |
 | [GSOC-25] Facial Sentiment Optimization and RuxaiLab Integration | Facial Sentiment Analysis API | [#1](https://github.com/ruxailab/facial-sentiment-analysis-api/pull/1) |
 
+## Repositories Summary
+
+| Repository | Link |
+|-----------|------|
+| RUXAILAB | [RUXAILAB ](https://github.com/ruxailab/RUXAILAB) |
+| Web-eye-tracker-front | [web-eye-tracker-front](https://github.com/ruxailab/web-eye-tracker-front) |
+| Eye-tracker-api | [eye-tracker-api](https://github.com/ruxailab/eye-tracker-api) |
+| Facial-sentiment-analysis-api | [facial-sentiment-analysis-api](https://github.com/ruxailab/facial-sentiment-analysis-api) |
+
 ---
 
 ## Results & Achievements
 - Complete integration of eye tracking and sentiment analysis into RUXAILAB  
 - Real-time visualization of gaze and emotional metrics  
 - Modular and scalable architecture enabling future feature additions  
-- Extensive documentation for API usage, deployment, and calibration  
 - Open-source contributions with +866 commits to RUXAILAB  
 
 ---
 
 ## Future Work
 - Additional metrics for cognitive load  
-- Enhanced AI models for sentiment analysis and gaze prediction  
-- Automated analysis dashboards for post-test evaluation  
-- Community-driven extensions for other usability tests  
+- Enhanced AI models for sentiment analysis and gaze prediction   
+- Enhanced Methods of analysis with Facial, Eyes and Audio data gathered
 
 ---
 
 ## Conclusion
-My GSoC 2025 project successfully enhanced RUXAILAB with eye tracking, sentiment analysis, and pre/post-test tasks, bridging qualitative and quantitative usability testing. The contributions made the platform more robust, data-driven, and community-ready for real-world UX research.  
 
-I am grateful to my mentors, Marc Gonzalez Capdevila and Julio Manoel, and the RUXAILAB community for guidance and support. This experience strengthened my skills in machine learning, web development, UX research, and open-source collaboration.
+My GSoC 2025 project was an incredible journey and a complete success. Over the past months, I had the opportunity to work on something that challenged me in every possible way, integrating multiple AI models, each designed for a different purpose and type of media, and turning all of that into structured, meaningful data for UX analysis. Making eye tracking, sentiment analysis, and pre/post-test tasks work together in harmony was not only technically demanding but also deeply rewarding.  
+
+Throughout this process, I grew a lot as a developer. I learned how to deal with complex architectures, connect different repositories and APIs, and find creative solutions when things didn’t go as planned. More than just coding, this experience taught me how to be patient, persistent, and collaborative — skills that I’ll carry for the rest of my career.  
+
+I’m also really thankful for the RUXAILAB community. Working with contributors from so many different countries and cultures was inspiring and made me realize how powerful open source collaboration can be. And of course, I want to thank my mentors, Marc, Julio and Karine, who were my light when I felt lost or stuck. Their guidance and trust made all the difference, without them, this project would not have been the success it became.
