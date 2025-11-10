@@ -19,7 +19,7 @@
 Improving User Testing with Eye Tracking, Sentiment Analysis & Pre/Post Tasks
 
 ### GSoC Project Page
-- [GSoC 2025 with RUXAILAB](https://summerofcode.withgoogle.com/programs/2025/projects/gZbjuWuX)
+- [GSoC 2025 with RUXAILAB](https://summerofcode.withgoogle.com/programs/2025/projects/KrpA8CbI)
 
 ### Project Summary
 This project enhanced RUXAILAB, an open-source platform for usability evaluation, by integrating three major components:
@@ -91,12 +91,12 @@ Developed a full eye-tracking system with:
 
 | PR Title | Repository | Link |
 |----------|-----------|------|
-| Facial Sentiment Analysis Integration and Visualization | RUXAILAB | [#1007](https://github.com/ruxailab/RUXAILAB/pull/1007) |
-| Fix Audio Sentiment Analysis & Enhance UX | RUXAILAB | [#1005](https://github.com/ruxailab/RUXAILAB/pull/1005) |
-| Eye Tracking Module - Full Capture, Calibration & Real-Time Visualization Integration | RUXAILAB | [#951](https://github.com/ruxailab/RUXAILAB/pull/951) |
-| Eye-Tracking Calibration Interface – Standalone & RUXAILAB Integration | Web Eye Tracker Front | [#82](https://github.com/ruxailab/web-eye-tracker-front/pull/82) |
-| Update and Simplification of Gaze Tracking Prediction Pipeline | Eye Tracker API | [#41](https://github.com/ruxailab/eye-tracker-api/pull/41) |
-| Facial Sentiment Optimization and RuxaiLab Integration | Facial Sentiment Analysis API | [#1](https://github.com/ruxailab/facial-sentiment-analysis-api/pull/1) |
+| [GSOC-25] Facial Sentiment Analysis Integration and Visualization | RUXAILAB | [#1007](https://github.com/ruxailab/RUXAILAB/pull/1007) |
+| [GSOC-25] Fix Audio Sentiment Analysis & Enhance UX | RUXAILAB | [#1005](https://github.com/ruxailab/RUXAILAB/pull/1005) |
+| [GSOC-25] Eye Tracking Module - Full Capture, Calibration & Real-Time Visualization Integration | RUXAILAB | [#951](https://github.com/ruxailab/RUXAILAB/pull/951) |
+| [GSOC-25] Eye-Tracking Calibration Interface – Standalone & RUXAILAB Integration | Web Eye Tracker Front | [#82](https://github.com/ruxailab/web-eye-tracker-front/pull/82) |
+| [GSOC-25] Update and Simplification of Gaze Tracking Prediction Pipeline | Eye Tracker API | [#41](https://github.com/ruxailab/eye-tracker-api/pull/41) |
+| [GSOC-25] Facial Sentiment Optimization and RuxaiLab Integration | Facial Sentiment Analysis API | [#1](https://github.com/ruxailab/facial-sentiment-analysis-api/pull/1) |
 
 ---
 
