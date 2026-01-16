@@ -4,6 +4,7 @@
 ## ☀️ GSoC
 - [Overview](GSoC)
   - **GSoC 2024**
+  - [Eye Tracking Algorithm Optimization Based on Low‐Resolution Cameras ‐ Sitam Meur](https://github.com/ruxailab/RUXAILAB/wiki/Eye-Tracking-Algorithm-Optimization-Based-on-Low%E2%80%90Resolution-Cameras-%E2%80%90-Sitam-Meur)
   - **GSoC 2025**
   - [Transcription Tool for Usability Testing - Basma Elhoseny](https://github.com/ruxailab/RUXAILAB/wiki/Transcription-Tool-for-Usability-Testing-%E2%80%90-Basma-Elhoseny)
   - [UI Layout Optimization for RUXAILAB and Migrating the Codebase to Vue 3 - Sahitya Chandra](https://github.com/ruxailab/RUXAILAB/wiki/UI-Layout-Optimization-for-RUXAILAB-and-Migrating-the-Codebase-to-Vue-3-%E2%80%90-Sahitya-Chandra)
