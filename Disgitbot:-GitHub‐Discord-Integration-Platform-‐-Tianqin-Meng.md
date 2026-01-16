@@ -1,16 +1,3 @@
----
-title: "Google Summer of Code 2025 - Disgitbot: GitHub-Discord Integration Platform"
-contributor: Tianqin Meng
-github: https://github.com/tqmsh
-project_repo: https://github.com/ruxailab/disgitbot
-organization: RUXAILAB
-program_link: https://summerofcode.withgoogle.com/programs/2025/projects/gZbjuWuX
-mentors:
-  - Marc Gonzalez Capdevila
-  - Karine Pistili Rodrigues
-  - Julio Manoel
----
-
 # GSoC 2025 - Disgitbot: GitHub-Discord Integration Platform
 
 **Repository:** [disgitbot](https://github.com/ruxailab/disgitbot)  
