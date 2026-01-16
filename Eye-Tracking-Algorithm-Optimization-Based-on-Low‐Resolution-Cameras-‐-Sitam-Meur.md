@@ -1,19 +1,3 @@
----
-title: Google Summer of Code 2024 – Eye Tracking Algorithm Optimization Based on Low-Resolution Cameras
-contributor: Sitam Meur
-github: https://github.com/sitammeur
-linkedin: https://www.linkedin.com/in/sitammeur/
-project_repo: 
-    - https://github.com/ruxailab/eye-tracker-api
-    - https://github.com/ruxailab/web-eye-tracker-front
-organization: RUXAILAB
-program_link: https://summerofcode.withgoogle.com/archive/2024/projects/lEPzZg7S
-mentors:
-  - Vinicius
-  - Marc
-  - Karine Pistili
-date: 2024-09-05
----
 
 # <img align="center" width="60px" src="https://en.opensuse.org/images/9/91/Gsocsun.png"> GSoC'24 — Eye Tracking Algorithm Optimization Based on Low-Resolution Cameras
 
