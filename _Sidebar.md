@@ -1,4 +1,4 @@
-## 🏠 Home
+## 🏠 RUXAILAB
 - [About](Home)
 
 ## ☀️ GSoC
