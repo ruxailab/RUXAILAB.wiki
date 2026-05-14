@@ -15,8 +15,8 @@ UX Remote LAB provides a collaborative environment for creators to share their p
 
 ### Support
 
-- [Report a Bug 🐛](https://github.com/uramakilab/remote-usability-lab/issues/new)
-- [Request a Feature 🚀](https://github.com/uramakilab/remote-usability-lab/issues/new)
+- [Report a Bug 🐛](https://github.com/uramakilab/remote-usability-lab/issues/new?template=bug.yml)
+- [Request a Feature 🚀](https://github.com/uramakilab/remote-usability-lab/issues/new?template=feature.yml)
 - [Ask a Question 🤗](https://github.com/uramakilab/remote-usability-lab/discussions)
 
 For commercial support, academic collaborations, and answers to common questions, please use [Get Support]() to contact us.
