@@ -13,3 +13,5 @@
   - [Disgitbot: GitHub-Discord Integration Platform - Tianqin Meng](https://github.com/ruxailab/RUXAILAB/wiki/Disgitbot:-GitHub%E2%80%90Discord-Integration-Platform-%E2%80%90-Tianqin-Meng)
   - [AI-Powered Accessibility Evaluation in Ruxailab - Vishal Kumar](https://github.com/ruxailab/RUXAILAB/wiki/AI%E2%80%90Powered-Accessibility-Evaluation-in-Ruxailab-%E2%80%90-Vishal-Kumar)
   - [Improving User Testing with Eye Tracking, Sentiment Analysis & Pre Post Tasks ‐ João Franzoni](https://github.com/ruxailab/RUXAILAB/wiki/Improving-User-Testing-with-Eye-Tracking,-Sentiment-Analysis-&-Pre-Post-Tasks-%E2%80%90-Jo%C3%A3o-Franzoni)
+  - **GSoC 2026**
+  - [Focus Group Management and Analysis Module ‐ M. Mohith](https://github.com/ruxailab/RUXAILAB/wiki/Focus-Group-Management-and-Analysis-Module-%E2%80%90-Mohith)
