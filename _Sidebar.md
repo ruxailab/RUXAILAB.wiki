@@ -15,3 +15,6 @@
   - [Improving User Testing with Eye Tracking, Sentiment Analysis & Pre Post Tasks ‐ João Franzoni](https://github.com/ruxailab/RUXAILAB/wiki/Improving-User-Testing-with-Eye-Tracking,-Sentiment-Analysis-&-Pre-Post-Tasks-%E2%80%90-Jo%C3%A3o-Franzoni)
   - **GSoC 2026**
   - [Focus Group Management and Analysis Module ‐ M. Mohith](https://github.com/ruxailab/RUXAILAB/wiki/Focus-Group-Management-and-Analysis-Module-%E2%80%90-Mohith)
+  - [Unified Logging and Traceability System for Usability Studies ‐ Justin Timothy](https://github.com/ruxailab/RUXAILAB/wiki/Unified-Logging-and-Traceability-System-for-Usability-Studies-%E2%80%90-Justin-Timothy)
+  - [AI Tool for Heuristic Evaluation ‐ Montse Ponsa](https://github.com/ruxailab/RUXAILAB/wiki/AI-Tool-for-Heuristic-Evaluation-%E2%80%90-Montse-Ponsa)
+
