@@ -1,6 +1,6 @@
 ## 🏠 RUXAILAB
 - [About](https://github.com/ruxailab/RUXAILAB/wiki/Home)
-- [Wiki contribution guide](https://github.com/ruxailab/RUXAILAB/wiki/wiki-contribution-guide)
+- [Wiki contribution guide](https://github.com/ruxailab/RUXAILAB/wiki/Wiki-Contribution-Guide)
 
 ## 🛠️ Development
 - [Developer Guide](https://github.com/ruxailab/RUXAILAB/wiki/Developer-Guide)
